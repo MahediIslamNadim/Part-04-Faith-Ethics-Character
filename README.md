@@ -2,7 +2,11 @@
 
 **স্তর:** Core Anchor (জ্ঞান ও ক্ষমতার সঠিক দিকনির্দেশনা)
 
-## এই Part-এ কী কী থাকবে
+## প্রকাশিত অধ্যায়সমূহ
+
+1. [Lesson 01: আত্মনিয়ন্ত্রণ, Dopamine বনাম তাকওয়া এবং জীবনের মূল উদ্দেশ্য](./02-self-control-and-discipline/lesson-01-self-control-dopamine-taqwa-purpose.md) | [Audio / Read-Aloud Script](./02-self-control-and-discipline/lesson-01-audio-script.txt)
+
+## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
 * `01-purpose-and-creation/` — স্রষ্টার সৃষ্টিতত্ত্ব, জীবনের লক্ষ্য ও বিনয়
 * `02-self-control-and-discipline/` — নফস/ডোপামিন নিয়ন্ত্রণ, ধৈর্য ও চরিত্র গঠন
 * `03-honesty-justice-amanah/` — সত্যবাদিতা, আমানতদারিতা ও ন্যায়বিচার
