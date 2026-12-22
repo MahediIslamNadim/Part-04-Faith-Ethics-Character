@@ -1,2 +1,14 @@
-# Part-04-Faith-Ethics-Character
-Part 04: Faith, Ethics &amp; Character — Moral Compass, Self-Control, Purpose, History, and Integrity
+# Part 04: Faith, Ethics & Character (ধার্মিকতা ও নৈতিক কম্পাস)
+
+**স্তর:** Core Anchor (জ্ঞান ও ক্ষমতার সঠিক দিকনির্দেশনা)
+
+## এই Part-এ কী কী থাকবে
+* `01-purpose-and-creation/` — স্রষ্টার সৃষ্টিতত্ত্ব, জীবনের লক্ষ্য ও বিনয়
+* `02-self-control-and-discipline/` — নফস/ডোপামিন নিয়ন্ত্রণ, ধৈর্য ও চরিত্র গঠন
+* `03-honesty-justice-amanah/` — সত্যবাদিতা, আমানতদারিতা ও ন্যায়বিচার
+* `04-history-of-polymaths/` — ইতিহাস ও আদর্শ বিজ্ঞানী-দার্শনিকদের জীবনদর্শন
+
+## নেভিগেশন
+| পূর্ববর্তী | মূল সূচিপত্র | পরবর্তী |
+| :--- | :--- | :--- |
+| [Part-03-Core-Science](https://github.com/MahediIslamNadim/Part-03-Core-Science) | [Master Index](https://github.com/MahediIslamNadim/Part-00-Master-Index) | [Part-05-Game-Theory-and-World](https://github.com/MahediIslamNadim/Part-05-Game-Theory-and-World) |
