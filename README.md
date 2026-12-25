@@ -1,6 +1,6 @@
 # Part 04: Faith, Ethics & Character (ধার্মিকতা, নৈতিকতা ও চরিত্র গঠন)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য ও বিনয় শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য, বিনয় এবং সময়ের বারাকাহ ও `Deep Focus` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -8,3 +8,4 @@
 - **Lesson 02:** [সততা, আমানত ও High-Trust সমাজ](03-honesty-justice-amanah/lesson-02-honesty-amanah-high-trust-society.md) | [অডিও স্ক্রিপ্ট](03-honesty-justice-amanah/lesson-02-audio-script.txt)
 - **Lesson 03:** [শুকর (কৃতজ্ঞতা), সবর (ধৈর্য) ও মানসিক দৃঢ়তা — Neurobiology ও ইসলামী দর্শন](04-gratitude-patience-resilience/lesson-03-shukr-sabr-and-mental-resilience.md) | [অডিও স্ক্রিপ্ট](04-gratitude-patience-resilience/lesson-03-audio-script.txt)
 - **Lesson 04:** [বিনয় (Humility) বনাম অহংকার (Ego) — জ্ঞানীর আসল পরিচয় ও আজীবন শেখার মানসিকতা](05-humility-and-service/lesson-04-humility-arrogance-and-lifelong-learning.md) | [অডিও স্ক্রিপ্ট](05-humility-and-service/lesson-04-audio-script.txt)
+- **Lesson 05:** [সময়ের মূল্য, বারাকাহ (Barakah) ও Deep Focus](06-purpose-time-and-barakah/lesson-05-time-management-barakah-and-deep-focus.md) | [অডিও স্ক্রিপ্ট](06-purpose-time-and-barakah/lesson-05-audio-script.txt)
