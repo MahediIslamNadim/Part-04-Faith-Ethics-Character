@@ -1,9 +1,10 @@
 # Part 04: Faith, Ethics & Character (ধার্মিকতা, নৈতিকতা ও চরিত্র গঠন)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা ও ধৈর্য শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য ও বিনয় শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
 - **Lesson 01:** [আত্মনিয়ন্ত্রণ, ডোপামিন বনাম তাকওয়া ও জীবনের লক্ষ্য](02-self-control-and-discipline/lesson-01-self-control-dopamine-taqwa-purpose.md) | [অডিও স্ক্রিপ্ট](02-self-control-and-discipline/lesson-01-audio-script.txt)
 - **Lesson 02:** [সততা, আমানত ও High-Trust সমাজ](03-honesty-justice-amanah/lesson-02-honesty-amanah-high-trust-society.md) | [অডিও স্ক্রিপ্ট](03-honesty-justice-amanah/lesson-02-audio-script.txt)
 - **Lesson 03:** [শুকর (কৃতজ্ঞতা), সবর (ধৈর্য) ও মানসিক দৃঢ়তা — Neurobiology ও ইসলামী দর্শন](04-gratitude-patience-resilience/lesson-03-shukr-sabr-and-mental-resilience.md) | [অডিও স্ক্রিপ্ট](04-gratitude-patience-resilience/lesson-03-audio-script.txt)
+- **Lesson 04:** [বিনয় (Humility) বনাম অহংকার (Ego) — জ্ঞানীর আসল পরিচয় ও আজীবন শেখার মানসিকতা](05-humility-and-service/lesson-04-humility-arrogance-and-lifelong-learning.md) | [অডিও স্ক্রিপ্ট](05-humility-and-service/lesson-04-audio-script.txt)
