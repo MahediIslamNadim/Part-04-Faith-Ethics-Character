@@ -1,19 +1,9 @@
-# Part 04: Faith, Ethics & Character (ধার্মিকতা ও নৈতিক কম্পাস)
+# Part 04: Faith, Ethics & Character (ধার্মিকতা, নৈতিকতা ও চরিত্র গঠন)
 
-**স্তর:** Core Anchor (জ্ঞান ও ক্ষমতার সঠিক দিকনির্দেশনা)
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা ও ধৈর্য শেখার ওপেন-সোর্স কারিকুলাম।
 
-## প্রকাশিত অধ্যায়সমূহ
+## লেসন তালিকা (Lessons)
 
-1. [Lesson 01: আত্মনিয়ন্ত্রণ, Dopamine বনাম তাকওয়া এবং জীবনের মূল উদ্দেশ্য](./02-self-control-and-discipline/lesson-01-self-control-dopamine-taqwa-purpose.md) | [Audio Script](./02-self-control-and-discipline/lesson-01-audio-script.txt)
-2. [Lesson 02: সত্যবাদিতা, আমানতদারিতা ও বিশ্বাসের শক্তি (High-Trust Society)](./03-honesty-justice-amanah/lesson-02-honesty-amanah-high-trust-society.md) | [Audio Script](./03-honesty-justice-amanah/lesson-02-audio-script.txt)
-
-## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
-* `01-purpose-and-creation/` — স্রষ্টার সৃষ্টিতত্ত্ব, জীবনের লক্ষ্য ও বিনয়
-* `02-self-control-and-discipline/` — নফস/ডোপামিন নিয়ন্ত্রণ, ধৈর্য ও চরিত্র গঠন
-* `03-honesty-justice-amanah/` — সত্যবাদিতা, আমানতদারিতা ও ন্যায়বিচার
-* `04-history-of-polymaths/` — ইতিহাস ও আদর্শ বিজ্ঞানী-দার্শনিকদের জীবনদর্শন
-
-## নেভিগেশন
-| পূর্ববর্তী | মূল সূচিপত্র | পরবর্তী |
-| :--- | :--- | :--- |
-| [Part-03-Core-Science](https://github.com/MahediIslamNadim/Part-03-Core-Science) | [Master Index](https://github.com/MahediIslamNadim/Part-00-Master-Index) | [Part-05-Game-Theory-and-World](https://github.com/MahediIslamNadim/Part-05-Game-Theory-and-World) |
+- **Lesson 01:** [আত্মনিয়ন্ত্রণ, ডোপামিন বনাম তাকওয়া ও জীবনের লক্ষ্য](02-self-control-and-discipline/lesson-01-self-control-dopamine-taqwa-purpose.md) | [অডিও স্ক্রিপ্ট](02-self-control-and-discipline/lesson-01-audio-script.txt)
+- **Lesson 02:** [সততা, আমানত ও High-Trust সমাজ](03-honesty-justice-amanah/lesson-02-honesty-amanah-high-trust-society.md) | [অডিও স্ক্রিপ্ট](03-honesty-justice-amanah/lesson-02-audio-script.txt)
+- **Lesson 03:** [শুকর (কৃতজ্ঞতা), সবর (ধৈর্য) ও মানসিক দৃঢ়তা — Neurobiology ও ইসলামী দর্শন](04-gratitude-patience-resilience/lesson-03-shukr-sabr-and-mental-resilience.md) | [অডিও স্ক্রিপ্ট](04-gratitude-patience-resilience/lesson-03-audio-script.txt)
