@@ -1,6 +1,6 @@
 # Part 04: Faith, Ethics & Character (ধার্মিকতা, নৈতিকতা ও চরিত্র গঠন)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য, বিনয়, সময়ের বারাকাহ এবং রাগ নিয়ন্ত্রণ ও সহমর্মিতা শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য, বিনয়, সময়ের বারাকাহ, রাগ নিয়ন্ত্রণ এবং ন্যায়বিচার ও হালাল ব্যবসার নীতি শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -10,3 +10,4 @@
 - **Lesson 04:** [বিনয় (Humility) বনাম অহংকার (Ego) — জ্ঞানীর আসল পরিচয় ও আজীবন শেখার মানসিকতা](05-humility-and-service/lesson-04-humility-arrogance-and-lifelong-learning.md) | [অডিও স্ক্রিপ্ট](05-humility-and-service/lesson-04-audio-script.txt)
 - **Lesson 05:** [সময়ের মূল্য, বারাকাহ (Barakah) ও Deep Focus](06-purpose-time-and-barakah/lesson-05-time-management-barakah-and-deep-focus.md) | [অডিও স্ক্রিপ্ট](06-purpose-time-and-barakah/lesson-05-audio-script.txt)
 - **Lesson 06:** [রাগ নিয়ন্ত্রণ, সহমর্মিতা (Empathy) ও সুন্দর কথার শক্তি](07-anger-empathy-and-speech/lesson-06-anger-management-empathy-and-power-of-good-words.md) | [অডিও স্ক্রিপ্ট](07-anger-empathy-and-speech/lesson-06-audio-script.txt)
+- **Lesson 07:** [ন্যায়বিচার (Adl), হালাল রিজিক ও আমানতদার ব্যবসা](08-justice-halal-rizq-and-business/lesson-07-justice-adl-halal-rizq-and-ethical-business.md) | [অডিও স্ক্রিপ্ট](08-justice-halal-rizq-and-business/lesson-07-audio-script.txt)
