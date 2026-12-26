@@ -1,6 +1,6 @@
 # Part 04: Faith, Ethics & Character (ধার্মিকতা, নৈতিকতা ও চরিত্র গঠন)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য, বিনয়, সময়ের বারাকাহ, রাগ নিয়ন্ত্রণ, ন্যায়বিচার ও হালাল ব্যবসা, এবং পরিবারের হক ও সদকায়ে জারিয়া শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য, বিনয়, সময়ের বারাকাহ, রাগ নিয়ন্ত্রণ, ন্যায়বিচার ও হালাল ব্যবসা, পরিবারের হক ও সদকায়ে জারিয়া, এবং শূরা, সেবামূলক নেতৃত্ব ও নৈতিক সাহস শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -12,3 +12,4 @@
 - **Lesson 06:** [রাগ নিয়ন্ত্রণ, সহমর্মিতা (Empathy) ও সুন্দর কথার শক্তি](07-anger-empathy-and-speech/lesson-06-anger-management-empathy-and-power-of-good-words.md) | [অডিও স্ক্রিপ্ট](07-anger-empathy-and-speech/lesson-06-audio-script.txt)
 - **Lesson 07:** [ন্যায়বিচার (Adl), হালাল রিজিক ও আমানতদার ব্যবসা](08-justice-halal-rizq-and-business/lesson-07-justice-adl-halal-rizq-and-ethical-business.md) | [অডিও স্ক্রিপ্ট](08-justice-halal-rizq-and-business/lesson-07-audio-script.txt)
 - **Lesson 08:** [পরিবারের হক, সদকায়ে জারিয়া (Sadaqah Jariyah) ও শতবর্ষী উত্তরাধিকার (Legacy)](09-family-community-and-legacy/lesson-08-family-rights-sadaqah-jariyah-and-building-a-legacy.md) | [অডিও স্ক্রিপ্ট](09-family-community-and-legacy/lesson-08-audio-script.txt)
+- **Lesson 09:** [পরামর্শ (Shura), সেবামূলক নেতৃত্ব (Servant Leadership) ও নৈতিক সাহস](10-shura-leadership-and-courage/lesson-09-shura-leadership-and-moral-courage.md) | [অডিও স্ক্রিপ্ট](10-shura-leadership-and-courage/lesson-09-audio-script.txt)
