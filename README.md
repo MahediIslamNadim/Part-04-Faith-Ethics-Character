@@ -1,6 +1,6 @@
 # Part 04: Faith, Ethics & Character (ধার্মিকতা, নৈতিকতা ও চরিত্র গঠন)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য, বিনয়, সময়ের বারাকাহ, রাগ নিয়ন্ত্রণ, ন্যায়বিচার ও হালাল ব্যবসা, পরিবারের হক ও সদকায়ে জারিয়া, শূরা ও সেবামূলক নেতৃত্ব, ডিজিটাল তাকওয়া ও `AI` নৈতিকতা, ক্ষমা ও তাওয়াক্কুল, এবং ইহসান, নিখুঁত দক্ষতা (`Mastery`) ও নীরব অধ্যবসায় (`Grit`) শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য, বিনয়, সময়ের বারাকাহ, রাগ নিয়ন্ত্রণ, ন্যায়বিচার ও হালাল ব্যবসা, পরিবারের হক ও সদকায়ে জারিয়া, শূরা ও সেবামূলক নেতৃত্ব, ডিজিটাল তাকওয়া ও `AI` নৈতিকতা, ক্ষমা ও তাওয়াক্কুল, ইহসান ও নিখুঁত দক্ষতা (`Mastery`), এবং যুহদ, কানাআত ও ভোগবাদের ফাঁদ থেকে মুক্তি শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -16,3 +16,4 @@
 - **Lesson 10:** [ডিজিটাল তাকওয়া (Digital Taqwa), AI নৈতিকতা ও পরিবেশের আমানত (Khilafah)](11-digital-ethics-and-stewardship/lesson-10-digital-taqwa-ai-ethics-and-environmental-stewardship.md) | [অডিও স্ক্রিপ্ট](11-digital-ethics-and-stewardship/lesson-10-audio-script.txt)
 - **Lesson 11:** [ক্ষমা (Afw), তাওয়াক্কুল (Tawakkul), মানসিক প্রশান্তি ও সংকটে অটল থাকার বিজ্ঞান](12-forgiveness-tawakkul-and-inner-peace/lesson-11-forgiveness-tawakkul-inner-peace-and-crisis-resilience.md) | [অডিও স্ক্রিপ্ট](12-forgiveness-tawakkul-and-inner-peace/lesson-11-audio-script.txt)
 - **Lesson 12:** [ইহসান (Ihsan), কাজে নিখুঁত দক্ষতা (Mastery) ও নীরব অধ্যবসায় (Grit)](13-ihsan-excellence-and-mastery/lesson-12-ihsan-excellence-mastery-and-silent-grit.md) | [অডিও স্ক্রিপ্ট](13-ihsan-excellence-and-mastery/lesson-12-audio-script.txt)
+- **Lesson 13:** [যুহদ (Zuhd), কানাআত (Contentment) ও ভোগবাদের ফাঁদ থেকে মুক্তি — কমের মধ্যে প্রাচুর্য ও স্বাধীন জীবনের দর্শন](14-zuhd-contentment-and-freedom-from-consumerism/lesson-13-zuhd-qanaah-contentment-and-freedom-from-consumerism.md) | [অডিও স্ক্রিপ্ট](14-zuhd-contentment-and-freedom-from-consumerism/lesson-13-audio-script.txt)
