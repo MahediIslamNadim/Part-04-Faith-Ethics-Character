@@ -1,6 +1,6 @@
 # Part 04: Faith, Ethics & Character (ধার্মিকতা, নৈতিকতা ও চরিত্র গঠন)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য, বিনয়, সময়ের বারাকাহ, রাগ নিয়ন্ত্রণ, ন্যায়বিচার ও হালাল ব্যবসা, পরিবারের হক ও সদকায়ে জারিয়া, শূরা ও সেবামূলক নেতৃত্ব, এবং ডিজিটাল তাকওয়া, `AI` নৈতিকতা ও পরিবেশের আমানত শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য, বিনয়, সময়ের বারাকাহ, রাগ নিয়ন্ত্রণ, ন্যায়বিচার ও হালাল ব্যবসা, পরিবারের হক ও সদকায়ে জারিয়া, শূরা ও সেবামূলক নেতৃত্ব, ডিজিটাল তাকওয়া ও `AI` নৈতিকতা, এবং ক্ষমা, তাওয়াক্কুল ও সংকটে অটল থাকার বিজ্ঞান শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -14,3 +14,4 @@
 - **Lesson 08:** [পরিবারের হক, সদকায়ে জারিয়া (Sadaqah Jariyah) ও শতবর্ষী উত্তরাধিকার (Legacy)](09-family-community-and-legacy/lesson-08-family-rights-sadaqah-jariyah-and-building-a-legacy.md) | [অডিও স্ক্রিপ্ট](09-family-community-and-legacy/lesson-08-audio-script.txt)
 - **Lesson 09:** [পরামর্শ (Shura), সেবামূলক নেতৃত্ব (Servant Leadership) ও নৈতিক সাহস](10-shura-leadership-and-courage/lesson-09-shura-leadership-and-moral-courage.md) | [অডিও স্ক্রিপ্ট](10-shura-leadership-and-courage/lesson-09-audio-script.txt)
 - **Lesson 10:** [ডিজিটাল তাকওয়া (Digital Taqwa), AI নৈতিকতা ও পরিবেশের আমানত (Khilafah)](11-digital-ethics-and-stewardship/lesson-10-digital-taqwa-ai-ethics-and-environmental-stewardship.md) | [অডিও স্ক্রিপ্ট](11-digital-ethics-and-stewardship/lesson-10-audio-script.txt)
+- **Lesson 11:** [ক্ষমা (Afw), তাওয়াক্কুল (Tawakkul), মানসিক প্রশান্তি ও সংকটে অটল থাকার বিজ্ঞান](12-forgiveness-tawakkul-and-inner-peace/lesson-11-forgiveness-tawakkul-inner-peace-and-crisis-resilience.md) | [অডিও স্ক্রিপ্ট](12-forgiveness-tawakkul-and-inner-peace/lesson-11-audio-script.txt)
