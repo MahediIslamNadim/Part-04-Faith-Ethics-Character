@@ -1,6 +1,6 @@
 # Part 04: Faith, Ethics & Character (ধার্মিকতা, নৈতিকতা ও চরিত্র গঠন)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য, বিনয়, সময়ের বারাকাহ, রাগ নিয়ন্ত্রণ, ন্যায়বিচার ও হালাল ব্যবসা, পরিবারের হক ও সদকায়ে জারিয়া, শূরা ও সেবামূলক নেতৃত্ব, ডিজিটাল তাকওয়া ও `AI` নৈতিকতা, ক্ষমা ও তাওয়াক্কুল, ইহসান ও নিখুঁত দক্ষতা (`Mastery`), যুহদ, কানাআত ও ভোগবাদের ফাঁদ থেকে মুক্তি, এবং ইখলাস (`Ikhlas`), নিয়ত ও বুদ্ধিবৃত্তিক সততা (`Intellectual Honesty`) শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় আত্মনিয়ন্ত্রণ, সততা, আমানত, কৃতজ্ঞতা, ধৈর্য, বিনয়, সময়ের বারাকাহ, রাগ নিয়ন্ত্রণ, ন্যায়বিচার ও হালাল ব্যবসা, পরিবারের হক ও সদকায়ে জারিয়া, শূরা ও সেবামূলক নেতৃত্ব, ডিজিটাল তাকওয়া ও `AI` নৈতিকতা, ক্ষমা ও তাওয়াক্কুল, ইহসান ও নিখুঁত দক্ষতা (`Mastery`), যুহদ, কানাআত ও ভোগবাদের ফাঁদ থেকে মুক্তি, ইখলাস (`Ikhlas`), নিয়ত ও বুদ্ধিবৃত্তিক সততা (`Intellectual Honesty`), এবং হিকমাহ (`Hikmah`), নসীহা (`Nasihah`) ও আদবুল ইখতিলাফ (`Ethics of Disagreement`) শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -18,3 +18,4 @@
 - **Lesson 12:** [ইহসান (Ihsan), কাজে নিখুঁত দক্ষতা (Mastery) ও নীরব অধ্যবসায় (Grit)](13-ihsan-excellence-and-mastery/lesson-12-ihsan-excellence-mastery-and-silent-grit.md) | [অডিও স্ক্রিপ্ট](13-ihsan-excellence-and-mastery/lesson-12-audio-script.txt)
 - **Lesson 13:** [যুহদ (Zuhd), কানাআত (Contentment) ও ভোগবাদের ফাঁদ থেকে মুক্তি — কমের মধ্যে প্রাচুর্য ও স্বাধীন জীবনের দর্শন](14-zuhd-contentment-and-freedom-from-consumerism/lesson-13-zuhd-qanaah-contentment-and-freedom-from-consumerism.md) | [অডিও স্ক্রিপ্ট](14-zuhd-contentment-and-freedom-from-consumerism/lesson-13-audio-script.txt)
 - **Lesson 14:** [ইখলাস (Ikhlas), নিয়ত (Intention) ও বুদ্ধিবৃত্তিক সততা (Intellectual Honesty) — লোকদেখানো প্রশংসার ফাঁদ থেকে মুক্ত হয়ে সত্যিকারের গভীর কাজ করার বিজ্ঞান](15-sincerity-ikhlas-intention-and-intellectual-honesty/lesson-14-sincerity-ikhlas-niyyah-and-intellectual-honesty.md) | [অডিও স্ক্রিপ্ট](15-sincerity-ikhlas-intention-and-intellectual-honesty/lesson-14-audio-script.txt)
+- **Lesson 15:** [হিকমাহ (Hikmah / প্রজ্ঞা), নসীহা (Nasihah / কল্যাণকামী উপদেশ) ও আদবুল ইখতিলাফ (Ethics of Disagreement) — মতবিরোধে শত্রুতা না করে সত্যের পথে একসাথে হাঁটার শিল্প](16-hikmah-wisdom-nasihah-and-ethics-of-disagreement/lesson-15-hikmah-wisdom-nasihah-and-ethics-of-disagreement.md) | [অডিও স্ক্রিপ্ট](16-hikmah-wisdom-nasihah-and-ethics-of-disagreement/lesson-15-audio-script.txt)
