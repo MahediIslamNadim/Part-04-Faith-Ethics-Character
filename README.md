@@ -6,7 +6,7 @@
 
 - **Lesson 01:** [আত্মনিয়ন্ত্রণ, ডোপামিন বনাম তাকওয়া ও জীবনের লক্ষ্য](02-self-control-and-discipline/lesson-01-self-control-dopamine-taqwa-purpose.md) | [অডিও স্ক্রিপ্ট](02-self-control-and-discipline/lesson-01-audio-script.txt)
 - **Lesson 02:** [সততা, আমানত ও High-Trust সমাজ](03-honesty-justice-amanah/lesson-02-honesty-amanah-high-trust-society.md) | [অডিও স্ক্রিপ্ট](03-honesty-justice-amanah/lesson-02-audio-script.txt)
-- **Lesson 03:** [শুকর (কৃতজ্ঞতা), সবর (ধৈর্য) ও মানসিক দৃঢ়তা — Neurobiology ও ইসলামী দর্শন](04-gratitude-patience-resilience/lesson-03-shukr-sabr-and-mental-resilience.md) | [অডিও স্ক্রিপ্ট](04-gratitude-patience-resilience/lesson-03-shukr-sabr-and-mental-resilience.md)
+- **Lesson 03:** [শুকর (কৃতজ্ঞতা), সবর (ধৈর্য) ও মানসিক দৃঢ়তা — Neurobiology ও ইসলামী দর্শন](04-gratitude-patience-resilience/lesson-03-shukr-sabr-and-mental-resilience.md) | [অডিও স্ক্রিপ্ট](04-gratitude-patience-resilience/lesson-03-audio-script.txt)
 - **Lesson 04:** [বিনয় (Humility) বনাম অহংকার (Ego) — জ্ঞানীর আসল পরিচয় ও আজীবন শেখার মানসিকতা](05-humility-and-service/lesson-04-humility-arrogance-and-lifelong-learning.md) | [অডিও স্ক্রিপ্ট](05-humility-and-service/lesson-04-audio-script.txt)
 - **Lesson 05:** [সময়ের মূল্য, বারাকাহ (Barakah) ও Deep Focus](06-purpose-time-and-barakah/lesson-05-time-management-barakah-and-deep-focus.md) | [অডিও স্ক্রিপ্ট](06-purpose-time-and-barakah/lesson-05-audio-script.txt)
 - **Lesson 06:** [রাগ নিয়ন্ত্রণ, সহমর্মিতা (Empathy) ও সুন্দর কথার শক্তি](07-anger-empathy-and-speech/lesson-06-anger-management-empathy-and-power-of-good-words.md) | [অডিও স্ক্রিপ্ট](07-anger-empathy-and-speech/lesson-06-audio-script.txt)
